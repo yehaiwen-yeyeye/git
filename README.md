@@ -1,0 +1,3 @@
+﻿# git
+
+Local project repository.
